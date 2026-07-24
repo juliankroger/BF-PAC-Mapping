@@ -1,0 +1,14 @@
+{
+    "type": "FeatureCollection",
+    "name": "bf_pac_points",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        { "type": "Feature", "properties": { "id": 1, "project_name": "Neighborhood North to the Tribune Building", "loc_name": "Neighborhood North Pilot Space", "desc": "Current location of NNMOP", "img_url": "./img/nnmop.webp" }, "geometry": { "type": "Point", "coordinates": [ -80.320542, 40.755140 ] } },
+        { "type": "Feature", "properties": { "id": 2, "project_name": "Neighborhood North to the Tribune Building", "loc_name": "Tribune Building", "desc": "Tribune Building currently undergoing capital campaign.", "img_url": "./img/tribune.webp" }, "geometry": { "type": "Point", "coordinates": [ -80.320079, 40.753856 ] } }
+    ]
+}
